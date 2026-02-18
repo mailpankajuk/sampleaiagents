@@ -1,0 +1,53 @@
+you can use these steps to move from "looking at the data" to "extracting insights."
+
+Step 0: clean the data first
+
+
+Step 1: Data Harmonization (The Foundation)
+As we cannot compare the two years directly until you align them. The scales used in 2021 (e.g., "Extremely useful") differ from 2023 (e.g., "Essential").
+
+converted all Likert scales to a numeric 1–5 format (where 5 is the most positive/important) so you can calculate averages.
+
+Your group task: Identify "Bridge Variables." These are questions asked in both years.
+
+Examples: Clarity of lecture content, Personality of lecturer, Academic support, and Team projects.
+
+Meeting Discussion: Assign one person to create a "Master List" of these overlapping variables.
+
+Step 2: Descriptive Comparison (The "What")
+Once you have the bridge variables, compare the average scores between 2021 and 2023.
+
+Goal: Find out if students' priorities shifted after the pandemic.
+
+Analysis: Calculate the mean for "Teaching Excellence" (TE) items in 2021 vs. 2023.
+
+Visual: Create a "Butterfly Chart" or a grouped bar chart showing the top 5 priorities for 2021 on one side and 2023 on the other.
+
+Hypothesis to test: Did "Online Resources" or "Technology Use" become more or less "Essential" in 2023 compared to 2021?
+
+Step 3: Student Personas (The "Clustering")
+The project asks for clusters. Instead of looking at "average students," look for "types" of students.
+
+Method: Use K-Means Clustering on the "Student Experience" variables.
+
+Possible Personas:
+
+The Independent Learner: High scores for VLE materials and textbooks, low interest in group work.
+
+The Social Learner: High scores for tutorials, team projects, and peer support.
+
+The Career-Focused: High scores for careers support and meeting statisticians.
+
+Meeting Discussion: Based on your own experience, what "types" of students do you think exist in the Maths & Stats department? Use the data to prove or disprove these archetypes.
+
+Step 4: Qualitative "Deep Dive" (The "Why")
+The numbers tell you what happened, but the text entries (Questions 7–9 in 2023, and the "Definition TE" in 2021) tell you why.
+
+Task: Use a Word Cloud or a simple keyword count (e.g., how many times "recorded," "feedback," or "approachable" appear).
+
+Storytelling: Find 2–3 powerful quotes from 2023 that explain why a certain factor (like "Mental Health Support") is now "Essential."
+
+Step 5: Preparing the Group Submission
+Remember your audience: General Educators. * Avoid saying: "The p-value was 0.05 and the silhouette score was 0.4."
+
+Do say: "We found three distinct groups of students. The largest group, 'The Tech-Enabled Learners,' considers lecture recordings even more vital now than they did in 2021."

@@ -1,0 +1,312 @@
+Project Description
+
+
+
+
+Teaching staff from the School of Mathematics and Statistics at the University of Glasgow were interested to know what students perceive to be teaching excellence in Maths and Stats. They decided to survey final year undergraduate students in 2021 where they asked a variety of questions based on a known survey tool (that you can find on Moodle). This was repeated again in 2023 but by different people but they wanted to see if student perceptions had since change.
+
+
+Data
+The data for this project is available on Moodle under the group work project description folder.
+The data comprises of two separate CSV files
+* 2023_data.csv which contains the data collected in 2023
+* 2021_data.csv which contains the data collected in 2021
+Please note that the same questions were not asked in each year, but they are both loosely based on the survey you can find by reading the material on Moodle.
+
+
+Question of interest
+1. How do student perceive teaching excellence, and their student experience?
+2. Was there any differences between 2021 and 2023?
+
+
+2021 data information
+Questions collected on
+* Student demographics
+* Likert scales
+   1. Teaching excellence 
+   2. Student experience 
+   3. Excellent lecture 
+* Open Questions
+ Not at all useful,  Slightly useful,  Moderately useful,  Very useful,  Extremely useful \newline  Highly negative,  Moderately negative,  Neutral,  Moderately positive,  Highly positive \newline  Worst property,  Bad property,  Neutral,  Good property,  Best property
+Variable
+	Description
+	Type
+	Units/Categories
+	
+
+	Degree programme
+	4 different study
+programmes in the
+University of Glasgow
+	Categorical
+	Age
+	age in numbers
+	Continuous
+	MSci-Single Honours
+MSci-Combined Honours
+BCc-Single Honours
+BCc-Combined Honours
+	Gender
+	indicator of gender
+	Binary
+	0= Male
+1= Female
+	Nationality
+	country of origin
+	Categorical
+	
+
+	
+
+Variable
+	
+
+	Type
+	Questions related to teaching excellence
+	
+
+	
+
+	Personality of the teacher
+	Ordinal
+	1-5
+	Listening to students
+	Ordinal
+	1-5
+	Open-minded, engaging and fairness teacher
+	Ordinal
+	1-5
+	Good communicator
+	Ordinal
+	1-5
+	Academic support
+	Ordinal
+	1-5
+	Teacher's passion for the subject
+	Ordinal
+	1-5
+	Small-group workshops
+	Ordinal
+	1-5
+	Advice for coursework or exams
+	Ordinal
+	1-5
+	Difficulty of exams
+	Ordinal
+	1-5
+	Discussion of current news
+	
+
+	
+
+	related to the subject of interest
+	Ordinal
+	1-5
+	Opportunities to meet famous statisticians
+	Ordinal
+	1-5
+	Presence of Laboratories
+	Ordinal
+	1-5
+	Promoting critical thinking
+	Ordinal
+	1-5
+	
+
+Variable
+	
+
+	Type
+	Questions related to student experience
+	
+
+	
+
+	Online lectures
+	Ordinal
+	1-5
+	Lab campus lectures
+	Ordinal
+	1-5
+	Tutorials
+	Ordinal
+	1-5
+	Academic support
+	Ordinal
+	1-5
+	Study facilities (Library, Hub...)
+	Ordinal
+	1-5
+	IT facilities and support
+	Ordinal
+	1-5
+	Class representatives
+	Ordinal
+	1-5
+	Student support services
+	Ordinal
+	1-5
+	Peer support
+	Ordinal
+	1-5
+	Learning resources (lecture material, textbooks..)
+	Ordinal
+	1-5
+	Pre-exam advice
+	Ordinal
+	1-5
+	Post-exam feedback
+	Ordinal
+	1-5
+	Advice on coursework
+	Ordinal
+	1-5
+	Feedback on coursework
+	Ordinal
+	1-5
+	Support during practicals
+	Ordinal
+	1-5
+	Feedback on practical reports
+	Ordinal
+	1-5
+	Small group workshops/tutorials
+	Ordinal
+	1-5
+	Research seminars
+	Ordinal
+	1-5
+	Team projects
+	Ordinal
+	1-5
+	Engagement with postgraduate students
+	Ordinal
+	1-5
+	Opportunities to meet statisticians
+	Ordinal
+	1-5
+	Careers support
+	Ordinal
+	1-5
+	Learning environment
+	Ordinal
+	1-5
+	
+
+Variable
+	
+
+	Type
+	Questions related to excellent lecture
+	
+
+	
+
+	Didactic, passive lecture
+	Ordinal
+	1-5
+	Interactive lecture (encourages discussion, debate...)
+	Ordinal
+	1-5
+	Interactive lecture (Polls, Kahoot and similar technology)
+	Ordinal
+	1-5
+	Includes relevant research on the subject
+	Ordinal
+	1-5
+	Includes problem-based learning
+	Ordinal
+	1-5
+	Involving small-group work
+	Ordinal
+	1-5
+	Challenging content
+	Ordinal
+	1-5
+	Requires further reading
+	Ordinal
+	1-5
+	
+
+Open text questions
+	Personally, how do you define teaching excellence? Please give examples of an excellent
+lecture/lecturer and of a lecture/lecturer that did not meet your definition of teaching
+excellence and explain why.
+	Has COVID-19 changed your idea of teaching excellence? If so, explain why and what has
+changed.
+	Do you have any further comments or thoughts about teaching excellence and your student
+experience at the University of Glasgow?
+	
+
+
+
+2023 data information
+Text entry questions (questions  and 9 ): the participant is required to write some text (e.g. the programme of study, the nationality). Data from question 1 is not available since it asked personal information. Likert questions (questions 4,5 and 6 ): the participant is presented with a list of items and he/she has to assign to each of them a level among the different scale points. We included five scale points: Irrelevant, Not so important, Neutral, Important and Essential. These questions represent Likert items, meaning that they are used to measure students' attitude to a certain item.
+* Question 2. Please write your programme of study.
+* Question 3. What is your nationality?
+* Question 4. How would you rate the following in terms of Teaching Excellence?
+4.1 Clarity of lecture content
+4.2 Personality of lecturer
+4.3 Academic support from lecturers
+4.4 Advice for coursework or exams
+4.5 Presence of pre-practicals
+4.6 Feedback after coursework or exam
+4.7 Inclusion and discussion of relevant research
+4.8 Includes team projects [group work]
+4.9 Includes Problem-Based Learning [PBL]
+4.10 Diffculty of Exams
+4.11 Research seminars
+4.12 Academic Rank of the lecturer
+4.13 Number of enrolled students in the course
+4.14 Use of Technology during lectures
+4.15 Advice on practical reports
+* Question 5. What impact do the following have on your "Student Experience"?
+5.1 Lectures
+5.2 Practicals
+5.3 Lecture facilities
+5.4 Laboratory facilities
+5.5 Academic support from lecturers
+5.6 Scholarships
+5.7 Study facilities [Libraries, Study rooms]
+5.8 IT facilities and support
+5.9 Mental health support [Centre for Wellbeing]
+5.10 Careers support [Employability and Careers Centre]
+5.11 Learning resources, e.g., textbooks and e-books
+5.12 Pre-exam advice
+5.13 Post-exam feedback
+5.14 Advice/Feedback on coursework
+5.15 Pre-practicals
+5.16 Support during practicals
+5.17 Research seminars
+5.18 Team projects [group work]
+5.19 Campus environment
+5.20 Opportunity to meet scientists and employers
+5.21 Small-group tutorials
+* Question 6. Which of the following words or phrases describe an excellent lecture?
+6.1 Didactic [passive lecture]
+6.2 Interactive lecture [encourages discussion and/or debate, includes Kahoot/Mentimeter or similar technologies]
+6.3 Includes problem-based learning [PBL]
+6.4 Has challenging content
+6.5 Requires further reading
+6.6 Materials provided before the lecture in the virtual learning environment [lecture slides, recommended readings]
+6.7 Materials provided after the lecture in the virtual learning environment [lecture slides, recommended readings, lecture recordings]
+* Question 7. Can you give your personal definition of Teaching Excellence?
+* Question 8. Do you think the concept of Teaching Excellence is evolving in time? Please explain your answer.
+* Question 9. Do you have any further comments or thoughts on maintaining or improving Teaching Excellence and the Student Experience at the University of Glasgow?
+
+
+How to start
+to complete this project, you may find it helpful to consider each year separately. I would recommend trying to see if you can identify any clusters of students within each year who can be clustered by their student experience and what they believe is teaching excellence.
+
+
+Group Submission
+
+
+Your group have been asked to provide the results of the group project in such a way that best communicates the outcomes. Please aim this submission to general educators (not necessarily who teach maths or stats) who are interested in the outcomes but have little understanding of data analytics.
+Your group can present the results in anyway you like. You might find it helpful to consider
+   1. A written report (no more than 5 pages long)
+
+
+but you can choose any communication method that you think best delivers the message you would like to convey to the relevant stakeholders.
+Please ensure your group submission has an informative title and a list of group members.
+Only one member of the team should submit the group work on behalf of the group (specifically component 2). Submissions will be set so that the rest of the group can see what has been uploaded.
